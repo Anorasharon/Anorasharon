@@ -1,6 +1,6 @@
 # Hi, I'm Anora Sharon Tessie S 👋
 
-🎯 Embedded Firmware Engineer | AI & Computer Vision Enthusiast  
+🎯 Embedded Firmware Engineer
 🔧 Building hardware-integrated intelligent systems  
 
 ---
@@ -73,6 +73,8 @@ Integrated AI-based prediction logic with system-level design for healthcare mon
 
 ### 😷 Face Mask Detection using Deep Learning
 Developed a CNN-based computer vision model for real-time mask detection.
+
+(❁´◡`❁)Do check out my repositories for other interesting projects.
 
 ---
 
